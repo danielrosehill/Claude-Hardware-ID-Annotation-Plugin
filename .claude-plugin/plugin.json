@@ -1,0 +1,12 @@
+{
+  "name": "hardware-id-annotation",
+  "version": "1.0.0",
+  "description": "Identify and annotate hardware components from photos — circuit boards, motherboards, ICs — with overlays, datasheet cross-checks, and structured BOMs.",
+  "author": {
+    "name": "Daniel Rosehill",
+    "url": "https://github.com/danielrosehill"
+  },
+  "repository": "https://github.com/danielrosehill/Claude-Hardware-ID-Annotation-Plugin",
+  "license": "MIT",
+  "keywords": ["hardware", "electronics", "annotation", "circuit-board", "datasheet", "vision"]
+}
