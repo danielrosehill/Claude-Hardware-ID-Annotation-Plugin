@@ -45,6 +45,11 @@ Subdirs: `data/` (per-board records), `cache/datasheets/`, `state/`, `output/` (
 claude plugins install hardware-id-annotation@danielrosehill
 ```
 
+## Complementary plugins
+
+- [`hardware-spec-assembly`](https://github.com/danielrosehill/Claude-Hardware-Spec-Assembly-Plugin): Define hardware project BOMs with ESP32-first focus — onboarding captures location/vendors/on-hand gear, then skills…
+- [`procurement-tools`](https://github.com/danielrosehill/procurement-tools-plugin): Product research and procurement skills with a particular focus on technical specification conformance — does this part…
+
 ## License
 
 MIT
